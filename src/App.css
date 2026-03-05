@@ -9,6 +9,7 @@ header {
 h1 {
   font-size: 48px;
 }
+
 input {
   max-width: 620px;
   width: 100%;
@@ -16,6 +17,9 @@ input {
   height: 40px;
   text-align: center;
   font-size: 18px;
+  background-color: #f8efef;
+  border: none;
+  outline: none;
 }
 
 .container {
@@ -27,21 +31,28 @@ input {
   gap: 5px;
 }
 
-input {
-  background-color: #f8efef;
-  border: none;
-}
-
 .line {
   background-color: #fcfbfb;
   height: 60px;
   display: flex;
+  justify-content: space-between;
   align-items: center;
   font-size: 25px;
+  gap: 10px;
 }
 
 .line:hover {
   background-color: #f8efef;
+  cursor: pointer;
+}
+
+.copied-msg {
+  color: red;
+}
+
+.clickToCopy-msg {
+  width: 110px;
+  font-size: 18px;
 }
 
 footer {
